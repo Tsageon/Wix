@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GENERICBKA About</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">GENERICBKA</div>
+   <div class="hamburger" onclick="toggleMenu()">☰
+    <span></span>
+    <span></span>
+    <span></span>
+</div>
+
+<nav id="navMenu">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="services.html">Services</a>
+    <a href="contact.html">Contact</a>
+</nav>
+</header>
+
+<section class="about-wrapper">
+    <div class="about-left">
+        <h1>About Us</h1>
+        <p>
+            GENERICBKA is a digital banking service dedicated to keeping your 
+            <b>money safe… mostly from yourself.</b>  
+            <br><br>
+            We deliver safe, efficient and effective banking solutions 
+            for individuals of all tax brackets.
+        </p>
+
+        <div class="about-benefits">
+            <div class="benefit">
+                <h3>Zero Judgement</h3>
+                <p>We don’t ask why you’re withdrawing money at 2AM.</p>
+            </div>
+
+            <div class="benefit">
+                <h3>Full Digital Access</h3>
+                <p>Bank anywhere… except when our app is updating.</p>
+            </div>
+
+            <div class="benefit">
+                <h3>No Hidden Fees</h3>
+                <p>Fees may be hidden.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="about-right">
+        <img src="https://media.istockphoto.com/id/486937322/photo/credit-cards.webp?b=1&s=612x612&w=0&k=20&c=aq7VQ0YG9cuxnGz49Ovf3Sz92NX1D3nlpZEQYqoRJ_0=" alt="Bank image">
+    </div>
+</section>
+
+
+<section class="services-grid">
+    <h2>Our Services</h2>
+
+    <div class="service-container">
+        <div class="service-item"><h3>Smart Savings</h3><p>Earn 0.0% interest. Yes, really. Truly ground-breaking stuff.</p></div>
+        <div class="service-item"><h3>Digital Wallet</h3><p>Your money…our money…everyone’s money in one convenient app.</p></div>
+        <div class="service-item"><h3>Crypto Exchange</h3><p>Become rich someday(not today, maybe not tomorrow).</p></div>
+        <div class="service-item"><h3>Investment Manager</h3><p>We guide you on keeping your money safe from YOU.</p></div>
+    </div>
+</section>
+
+<footer class="full-footer">
+    <div class="footer-container">
+
+        <div class="footer-col">
+            <h3>GENERICBKA</h3>
+            <p>Your money… SAFELY away from you since 2026.</p>
+        </div>
+
+        <div class="footer-col">
+            <h4>Company</h4>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+        </div>
+
+        <div class="footer-col">
+            <h4>Support</h4>
+            <a href="#">Help Center</a>
+            <a href="#">FAQs</a>
+            <a href="#">Report Issue</a>
+        </div>
+
+        <div class="footer-col">
+            <h4>Contact</h4>
+            <p>Email: support@genericbka.com</p>
+            <p>Phone: +27 123 4567</p>
+            <div class="socials">
+                <span>FB</span>
+                <span>IG</span>
+                <span>TW</span>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        © 2026 GENERICBKA — All Rights Reserved
+    </div>
+</footer>
+<script>
+function toggleMenu() {
+    document.getElementById("navMenu").classList.toggle("active");
+    document.querySelector(".hamburger").classList.toggle("active");
+}
+</script>
+</body>
+</html>
